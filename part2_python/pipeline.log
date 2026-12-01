@@ -1,0 +1,410 @@
+2026-12-01 04:20:44,177 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 04:20:44,181 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (1).csv
+2026-12-01 04:20:44,276 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:20:44,278 - __main__ - INFO - Validating data schema...
+2026-12-01 04:20:44,284 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:20:44,287 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:20:44,289 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:20:44,349 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:20:44,353 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:20:44,380 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:20:44,383 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:20:44,435 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:20:44,437 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:20:44,458 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:20:46,460 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:20:46,462 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:20:48,833 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:20:48,836 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:20:48,849 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:20:48,852 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:20:48,865 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:20:48,886 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:20:49,485 - __main__ - INFO - Cleaned data saved to cleaned_traffic_data.csv
+2026-12-01 04:20:49,488 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 04:20:58,016 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (1).csv
+2026-12-01 04:20:58,090 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:20:58,092 - __main__ - INFO - Validating data schema...
+2026-12-01 04:20:58,096 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:20:58,099 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:20:58,101 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:20:58,151 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:20:58,153 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:20:58,175 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:20:58,178 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:20:58,230 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:20:58,233 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:20:58,241 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:21:00,242 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:21:00,244 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:21:02,764 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:21:02,766 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:21:02,776 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:21:02,780 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:21:02,790 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:21:02,807 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:33:27,086 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 04:33:27,088 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:33:27,211 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:33:27,213 - __main__ - INFO - Validating data schema...
+2026-12-01 04:33:27,216 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:33:27,217 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:33:27,219 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:33:27,317 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:33:27,320 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:33:27,358 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:33:27,360 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:33:27,446 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:33:27,449 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:33:27,455 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:33:30,163 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:33:30,167 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:33:32,253 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:33:32,255 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:33:32,263 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:33:32,265 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:33:32,272 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:33:32,286 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:33:32,595 - __main__ - INFO - Cleaned data saved to cleaned_traffic_data.csv
+2026-12-01 04:33:32,599 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 04:33:32,618 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:33:32,695 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:33:32,698 - __main__ - INFO - Validating data schema...
+2026-12-01 04:33:32,700 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:33:32,702 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:33:32,706 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:33:32,779 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:33:32,781 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:33:32,803 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:33:32,806 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:33:32,856 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:33:32,859 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:33:32,865 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:33:34,945 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:33:34,949 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:33:37,203 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:33:37,209 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:33:37,238 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:33:37,241 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:33:37,248 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:33:37,261 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:35:02,900 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 04:35:02,903 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:35:02,974 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:35:02,976 - __main__ - INFO - Validating data schema...
+2026-12-01 04:35:02,981 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:35:02,984 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:35:02,987 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:35:03,038 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:35:03,042 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:35:03,064 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:35:03,067 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:35:03,117 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:35:03,119 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:35:03,127 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:35:05,175 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:35:05,177 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:35:07,223 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:35:07,226 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:35:07,234 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:35:07,236 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:35:07,244 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:35:07,257 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:35:07,562 - __main__ - INFO - Cleaned data saved to cleaned_traffic_data.csv
+2026-12-01 04:35:07,567 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 04:44:41,778 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 04:44:41,781 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:44:41,897 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:44:41,901 - __main__ - INFO - Validating data schema...
+2026-12-01 04:44:41,903 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:44:41,905 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:44:41,906 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:44:41,994 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:44:41,997 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:44:42,030 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:44:42,032 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:44:42,104 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:44:42,106 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:44:42,112 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:44:44,870 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:44:44,872 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:44:46,853 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:44:46,855 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:44:46,862 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:44:46,866 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:44:46,875 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:44:46,888 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:44:47,219 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 04:44:47,223 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 04:51:57,896 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 04:51:57,899 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:51:57,968 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:51:57,971 - __main__ - INFO - Validating data schema...
+2026-12-01 04:51:57,974 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:51:57,978 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:51:57,980 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:51:58,031 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:51:58,033 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:51:58,055 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:51:58,059 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:51:58,110 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:51:58,113 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:51:58,119 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:52:00,285 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:52:00,289 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:52:03,259 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:52:03,264 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:52:03,275 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:52:03,278 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:52:03,289 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:52:03,307 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 04:52:03,900 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data1.csv
+2026-12-01 04:52:03,903 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 04:52:20,653 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 04:52:20,742 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 04:52:20,745 - __main__ - INFO - Validating data schema...
+2026-12-01 04:52:20,748 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 04:52:20,751 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 04:52:20,754 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 04:52:20,816 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 04:52:20,819 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 04:52:20,844 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 04:52:20,847 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 04:52:20,907 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 04:52:20,909 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 04:52:20,919 - __main__ - DEBUG - Processing column: temp
+2026-12-01 04:52:23,021 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:52:23,024 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 04:52:25,143 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 04:52:25,146 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 04:52:25,155 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 04:52:25,158 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 04:52:25,165 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 04:52:25,178 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:03:08,691 - __main__ - INFO - --- Test log entry to verify file creation on Google Drive ---
+2026-12-01 05:06:47,873 - __main__ - INFO - --- Test log entry to verify file creation on Google Drive ---
+2026-12-01 05:07:36,434 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 05:07:36,436 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:07:36,509 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:07:36,512 - __main__ - INFO - Validating data schema...
+2026-12-01 05:07:36,515 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:07:36,518 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:07:36,519 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:07:36,572 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:07:36,574 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:07:36,597 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:07:36,599 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:07:36,652 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:07:36,656 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:07:36,664 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:07:38,678 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:07:38,681 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:07:40,905 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:07:40,909 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:07:40,916 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:07:40,919 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:07:40,927 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:07:40,941 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:07:41,310 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:07:41,314 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 05:07:48,775 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:07:48,850 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:07:48,853 - __main__ - INFO - Validating data schema...
+2026-12-01 05:07:48,858 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:07:48,861 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:07:48,864 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:07:48,916 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:07:48,918 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:07:48,942 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:07:48,945 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:07:48,997 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:07:48,999 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:07:49,009 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:07:51,100 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:07:51,103 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:07:53,142 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:07:53,146 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:07:53,154 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:07:53,156 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:07:53,164 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:07:53,177 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:19:57,073 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 05:19:57,077 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:19:57,198 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:19:57,202 - __main__ - INFO - Validating data schema...
+2026-12-01 05:19:57,205 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:19:57,208 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:19:57,209 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:19:57,310 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:19:57,312 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:19:57,354 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:19:57,357 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:19:57,434 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:19:57,437 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:19:57,443 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:20:00,538 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:20:00,541 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:20:02,554 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:20:02,557 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:20:02,564 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:20:02,567 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:20:02,574 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:20:02,588 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:20:02,936 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:20:02,939 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 05:20:09,554 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:20:09,626 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:20:09,630 - __main__ - INFO - Validating data schema...
+2026-12-01 05:20:09,633 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:20:09,635 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:20:09,637 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:20:09,689 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:20:09,693 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:20:09,714 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:20:09,716 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:20:09,771 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:20:09,775 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:20:09,780 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:20:12,463 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:20:12,465 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:20:15,444 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:20:15,446 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:20:15,455 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:20:15,458 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:20:15,464 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:20:15,480 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:22:23,471 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 05:22:23,474 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:22:23,600 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:22:23,603 - __main__ - INFO - Validating data schema...
+2026-12-01 05:22:23,606 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:22:23,610 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:22:23,612 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:22:23,720 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:22:23,723 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:22:23,761 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:22:23,763 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:22:23,846 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:22:23,848 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:22:23,856 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:22:25,939 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:22:25,942 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:22:27,990 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:22:27,993 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:22:28,001 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:22:28,003 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:22:28,010 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:22:28,024 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:22:28,359 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:22:28,361 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 05:22:35,523 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (2).csv
+2026-12-01 05:22:35,641 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:22:35,643 - __main__ - INFO - Validating data schema...
+2026-12-01 05:22:35,646 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:22:35,648 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:22:35,652 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:22:35,750 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:22:35,752 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:22:35,796 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:22:35,799 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:22:35,900 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:22:35,902 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:22:35,907 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:22:38,557 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:22:38,559 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:22:40,554 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:22:40,556 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:22:40,564 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:22:40,567 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:22:40,575 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:22:40,588 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:37:51,441 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 05:37:51,444 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (3).csv
+2026-12-01 05:37:51,521 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:37:51,523 - __main__ - INFO - Validating data schema...
+2026-12-01 05:37:51,528 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:37:51,530 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:37:51,532 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:37:51,585 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:37:51,588 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:37:51,615 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:37:51,617 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:37:51,672 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:37:51,674 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:37:51,682 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:37:54,187 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:37:54,188 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:37:57,972 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:37:57,975 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:37:57,983 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:37:57,985 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:37:57,993 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:37:58,010 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:37:58,670 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:37:58,673 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 05:37:58,693 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (3).csv
+2026-12-01 05:37:58,768 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:37:58,770 - __main__ - INFO - Validating data schema...
+2026-12-01 05:37:58,775 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:37:58,777 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:37:58,780 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:37:58,831 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:37:58,833 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:37:58,856 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:37:58,859 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:37:58,910 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:37:58,913 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:37:58,920 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:38:01,034 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:38:01,037 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:38:03,119 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:38:03,122 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:38:03,130 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:38:03,132 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:38:03,140 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:38:03,153 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:44:36,517 - __main__ - INFO - === Data Pipeline Started ===
+2026-12-01 05:44:36,520 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (3).csv
+2026-12-01 05:44:36,595 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:44:36,598 - __main__ - INFO - Validating data schema...
+2026-12-01 05:44:36,602 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:44:36,605 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:44:36,609 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:44:36,661 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:44:36,663 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:44:36,687 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:44:36,690 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:44:36,741 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:44:36,743 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:44:36,751 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:44:38,757 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:44:38,759 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:44:40,738 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:44:40,740 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:44:40,748 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:44:40,751 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:44:40,758 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:44:40,771 - __main__ - INFO - === Data Cleaning Process Completed ===
+2026-12-01 05:44:41,117 - __main__ - INFO - Cleaned data saved to /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:44:41,120 - __main__ - INFO - === Data Pipeline Completed Successfully ===
+2026-12-01 05:44:47,441 - __main__ - INFO - Attempting to load data from Metro_Interstate_Traffic_Volume (3).csv
+2026-12-01 05:44:47,564 - __main__ - INFO - Successfully loaded data. Rows: 48204, Columns: 9
+2026-12-01 05:44:47,566 - __main__ - INFO - Validating data schema...
+2026-12-01 05:44:47,570 - __main__ - INFO - Schema validation passed. All expected columns are present.
+2026-12-01 05:44:47,572 - __main__ - INFO - === Starting Data Cleaning Process ===
+2026-12-01 05:44:47,575 - __main__ - INFO - Step 1: Standardizing categorical values...
+2026-12-01 05:44:47,675 - __main__ - INFO - No categorical standardization changes required.
+2026-12-01 05:44:47,677 - __main__ - INFO - Step 2: Parsing date_time field...
+2026-12-01 05:44:47,717 - __main__ - INFO - All date_time entries parsed successfully.
+2026-12-01 05:44:47,722 - __main__ - INFO - Step 3: Checking for duplicate rows...
+2026-12-01 05:44:47,805 - __main__ - WARNING - 17 duplicate rows were removed from the dataset.
+2026-12-01 05:44:47,808 - __main__ - INFO - Step 4: Detecting outliers and imputing values...
+2026-12-01 05:44:47,814 - __main__ - DEBUG - Processing column: temp
+2026-12-01 05:44:49,841 - __main__ - WARNING - 10 values in 'temp' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:44:49,843 - __main__ - DEBUG - Processing column: rain_1h
+2026-12-01 05:44:51,862 - __main__ - WARNING - 1 values in 'rain_1h' were identified as outliers or missing and imputed using monthly median.
+2026-12-01 05:44:51,865 - __main__ - DEBUG - Processing column: snow_1h
+2026-12-01 05:44:51,873 - __main__ - INFO - No outliers or missing values found in 'snow_1h'.
+2026-12-01 05:44:51,876 - __main__ - DEBUG - Processing column: traffic_volume
+2026-12-01 05:44:51,883 - __main__ - INFO - No outliers or missing values found in 'traffic_volume'.
+2026-12-01 05:44:51,897 - __main__ - INFO - === Data Cleaning Process Completed ===

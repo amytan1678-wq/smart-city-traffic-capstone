@@ -1,0 +1,42 @@
+2026-12-01 05:46:14,993 - __main__ - INFO - === Feature Engineering Pipeline Started ===
+2026-12-01 05:46:14,996 - __main__ - INFO - Loading cleaned data from /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:46:15,107 - __main__ - INFO - Data loaded successfully.
+2026-12-01 05:46:15,110 - __main__ - INFO - Dataset shape BEFORE feature engineering: Rows=48187, Columns=9
+2026-12-01 05:46:15,114 - __main__ - INFO - Step 1: Creating time features...
+2026-12-01 05:46:15,133 - __main__ - DEBUG - Time features created: hour, day_of_week, is_weekend, hour_sin/cos, day_sin/cos
+2026-12-01 05:46:15,134 - __main__ - INFO - Step 2: Encoding weather features...
+2026-12-01 05:46:15,162 - __main__ - DEBUG - One-Hot Encoded 'weather_main' into 10 columns: ['weather_Clouds', 'weather_Drizzle', 'weather_Fog', 'weather_Haze', 'weather_Mist', 'weather_Rain', 'weather_Smoke', 'weather_Snow', 'weather_Squall', 'weather_Thunderstorm']
+2026-12-01 05:46:15,180 - __main__ - DEBUG - Derived weather indicators created: has_precipitation, is_severe_weather, low_visibility
+2026-12-01 05:46:15,183 - __main__ - INFO - Step 3: Scaling numerical features...
+2026-12-01 05:46:15,198 - __main__ - DEBUG - MinMaxScaler applied to ['temp', 'clouds_all']
+2026-12-01 05:46:15,199 - __main__ - DEBUG - Min values used for scaling: [243.39   0.  ]
+2026-12-01 05:46:15,203 - __main__ - DEBUG - Max values used for scaling: [310.07 100.  ]
+2026-12-01 05:46:15,205 - __main__ - INFO - Step 4: Creating congestion target variable...
+2026-12-01 05:46:15,216 - __main__ - DEBUG - Congestion Thresholds calculated - Q25: 1192.50, Q75: 4933.00
+2026-12-01 05:46:15,239 - __main__ - DEBUG - Congestion categories mapped: Low=0, Medium=1, High=2
+2026-12-01 05:46:15,240 - __main__ - INFO - Dataset shape AFTER feature engineering: Rows=48187, Columns=31
+2026-12-01 05:46:17,075 - __main__ - INFO - ML-ready dataset saved to /content/drive/My Drive/ml_ready_traffic_data.csv
+2026-12-01 05:46:17,079 - __main__ - INFO - Final Shape: (48187, 31)
+2026-12-01 05:46:17,081 - __main__ - INFO - Columns: ['holiday', 'temp', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'day_sin', 'day_cos', 'weather_Clouds', 'weather_Drizzle', 'weather_Fog', 'weather_Haze', 'weather_Mist', 'weather_Rain', 'weather_Smoke', 'weather_Snow', 'weather_Squall', 'weather_Thunderstorm', 'has_precipitation', 'is_severe_weather', 'low_visibility', 'congestion_level', 'congestion_label']
+2026-12-01 05:46:17,084 - __main__ - INFO - === Feature Engineering Pipeline Completed Successfully ===
+2026-12-01 05:48:34,250 - __main__ - INFO - === Feature Engineering Pipeline Started ===
+2026-12-01 05:48:34,253 - __main__ - INFO - Loading cleaned data from /content/drive/My Drive/cleaned_traffic_data.csv
+2026-12-01 05:48:34,344 - __main__ - INFO - Data loaded successfully.
+2026-12-01 05:48:34,346 - __main__ - INFO - Dataset shape BEFORE feature engineering: Rows=48187, Columns=9
+2026-12-01 05:48:34,348 - __main__ - INFO - Step 1: Creating time features...
+2026-12-01 05:48:34,366 - __main__ - DEBUG - Time features created: hour, day_of_week, is_weekend, hour_sin/cos, day_sin/cos
+2026-12-01 05:48:34,367 - __main__ - INFO - Step 2: Encoding weather features...
+2026-12-01 05:48:34,385 - __main__ - DEBUG - One-Hot Encoded 'weather_main' into 10 columns: ['weather_Clouds', 'weather_Drizzle', 'weather_Fog', 'weather_Haze', 'weather_Mist', 'weather_Rain', 'weather_Smoke', 'weather_Snow', 'weather_Squall', 'weather_Thunderstorm']
+2026-12-01 05:48:34,399 - __main__ - DEBUG - Derived weather indicators created: has_precipitation, is_severe_weather, low_visibility
+2026-12-01 05:48:34,401 - __main__ - INFO - Step 3: Scaling numerical features...
+2026-12-01 05:48:34,413 - __main__ - DEBUG - MinMaxScaler applied to ['temp', 'clouds_all']
+2026-12-01 05:48:34,415 - __main__ - DEBUG - Min values used for scaling: [243.39   0.  ]
+2026-12-01 05:48:34,416 - __main__ - DEBUG - Max values used for scaling: [310.07 100.  ]
+2026-12-01 05:48:34,417 - __main__ - INFO - Step 4: Creating congestion target variable...
+2026-12-01 05:48:34,424 - __main__ - DEBUG - Congestion Thresholds calculated - Q25: 1192.50, Q75: 4933.00
+2026-12-01 05:48:34,459 - __main__ - DEBUG - Congestion categories mapped: Low=0, Medium=1, High=2
+2026-12-01 05:48:34,461 - __main__ - INFO - Dataset shape AFTER feature engineering: Rows=48187, Columns=31
+2026-12-01 05:48:35,615 - __main__ - INFO - ML-ready dataset saved to /content/drive/My Drive/ml_ready_traffic_data.csv
+2026-12-01 05:48:35,622 - __main__ - INFO - Final Shape: (48187, 31)
+2026-12-01 05:48:35,630 - __main__ - INFO - Columns: ['holiday', 'temp', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'day_sin', 'day_cos', 'weather_Clouds', 'weather_Drizzle', 'weather_Fog', 'weather_Haze', 'weather_Mist', 'weather_Rain', 'weather_Smoke', 'weather_Snow', 'weather_Squall', 'weather_Thunderstorm', 'has_precipitation', 'is_severe_weather', 'low_visibility', 'congestion_level', 'congestion_label']
+2026-12-01 05:48:35,635 - __main__ - INFO - === Feature Engineering Pipeline Completed Successfully ===
